@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# 入出力(動画・結果)はリポジトリに含めない
+output/*
+!output/.gitkeep
+samples/*
+!samples/.gitkeep
+*.mp4
+*.mov
+*.avi

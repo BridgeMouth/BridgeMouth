@@ -1,0 +1,12 @@
+# コア(追跡・速度計算)
+# CSRT トラッカーを使うため contrib 版を利用する
+opencv-contrib-python==4.10.0.84
+numpy==1.26.4
+
+# Phase 1 検証の速度グラフ用(任意)
+matplotlib==3.9.2
+
+# Phase 2 で利用予定(API 化)
+# fastapi==0.115.0
+# uvicorn[standard]==0.30.6
+# python-multipart==0.0.9
